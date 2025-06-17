@@ -2,6 +2,7 @@
 
 ## 🎮 Game Design Documents
 - [[Tomebound GDD - Overview]]
+- [[Tomebound GDD - Characters and NPCs]]
 - [[Tomebound GDD - Plazas]]
 - [[Tomebound GDD - Battlegrounds]]
 - [[Tomebound GDD - Gauntlets]]
