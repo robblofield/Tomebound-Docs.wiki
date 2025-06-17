@@ -3,6 +3,7 @@
 
 ## 🎮 Game Design Documents
 - [[Tomebound GDD - Overview]]
+- [[Tomebound GDD - Universe - The World of Tomebound]]
 - [[Tomebound GDD - Universe - Characters and NPCs]]
 - [[Tomebound GDD - Universe - Lore and Worldbuilding]]
 - [[Tomebound GDD - Levels - Plazas]]
