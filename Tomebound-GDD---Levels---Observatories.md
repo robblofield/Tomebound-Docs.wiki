@@ -1,7 +1,7 @@
 # Tomebound Game Design Document - Levels - Observatories
 
 ## Observatory Puzzle Index
-## Puzzle Type: Deduction
+### Puzzle Type: Deduction
 #### **"The Ancient Scales"**
 
 **Puzzle Type:** Deduction / Weight Comparison
@@ -9,7 +9,7 @@
 
 ---
 
-### **Overview**
+##### **Overview**
 
 In this Observatory chamber, the player is presented with **eight identical-looking rune weights** labeled in-engine **A through H**. One of these weights is **heavier than the others**.
 
@@ -17,7 +17,7 @@ Your task is to determine the **heavy rune** and place it onto the **Judgement P
 
 ---
 
-### **Mechanics**
+##### **Mechanics**
 
 To assist you, the room provides access to a device known as the **Ancient Scales**—a mystical weighing platform capable of comparing groups of rune weights.
 
@@ -25,7 +25,7 @@ However, the **Ancient Scales may only be used twice per attempt.** After two us
 
 ---
 
-### **Rules & Failure Conditions**
+##### **Rules & Failure Conditions**
 
 * **You may use the Ancient Scales up to 2 times per attempt.**
 * If the Scales are used a **third time**, all rune weights **disintegrate** and are replaced with a new randomized set.
