@@ -3,15 +3,18 @@
 
 ## 🎮 Game Design Documents
 - [[Tomebound GDD - Overview]]
-- [[Tomebound GDD - Characters and NPCs]]
-- [[Tomebound GDD - Plazas]]
-- [[Tomebound GDD - Battlegrounds]]
-- [[Tomebound GDD - Gauntlets]]
-- [[Tomebound GDD - Observatories]]
-- [[Tomebound GDD - Items]]
-- [[Tomebound GDD - Skill Trees]]
-- [[Tomebound GDD - Relics]]
-- [[Tomebound GDD - Achievements]]
+- [[Tomebound GDD - Universe - Characters and NPCs]]
+- [[Tomebound GDD - Universe - Lore and Worldbuilding]]
+- [[Tomebound GDD - Levels - Plazas]]
+- [[Tomebound GDD - Levels - Battlegrounds]]
+- [[Tomebound GDD - Levels - Gauntlets]]
+- [[Tomebound GDD - Levels - Observatories]]
+- [[Tomebound GDD - Gameplay - Enemies and Hazards]]
+- [[Tomebound GDD - Gameplay - Interactables and Inspectables]]
+- [[Tomebound GDD - Gameplay - Item Index]]
+- [[Tomebound GDD - Gameplay - Skill Index]]
+- [[Tomebound GDD - Gameplay - Relic Index]]
+- [[Tomebound GDD - Misc - Achievements]]
 
 ## 🧩 RaRa Systems
 - [[RaRa_Prototyping System]]
