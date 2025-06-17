@@ -498,12 +498,15 @@ Their rivalry, and lifelong refusal to work together, becomes the ironic foundat
 
 ### **3.2 Cast of Characters**
 
-**Wizard 1** – A steampunk lizard wizard with gold-rimmed, gear-shaped goggles—possibly prescription, but more likely just for appearances. He’s obsessed with ancient machinery and forgotten tech, always theorizing, never admitting when he's wrong. If they ever made a Funko Pop of him, he’d pre-order two: one to display, one to critique the accuracy of the paintwork.
+**Lyric** – A steampunk lizard wizard with gold-rimmed, gear-shaped goggles—possibly prescription, but more likely just for appearances. He’s obsessed with ancient machinery and forgotten tech, always theorizing, never admitting when he's wrong. If they ever made a Funko Pop of him, he’d pre-order two: one to display, one to critique the accuracy of the paintwork.
+He likes to believe he’s a brilliant, poetic intellect—part bard, part battle-savant—but his “lyrical” tendencies are more self-styled than real. The name *Lyric* is almost certainly a rebrand from something less memorable. How tragic…
 
-**Wizard 2** – A druidic lizard wizard who communes with vegetation, has been known date the odd element, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. It absolutely **was** a phase—but now it’s a lifestyle. Has strong “might eat your cat under a blood moon” energy.
+**Nyx** – A lizard wizard with a flair for the occult and a wardrobe full of bones. He communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. What began as a phase (so his parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests he might eat your cat under a blood moon.
+He takes his persona seriously (too seriously), speaks in cryptic fragments, and insists he can smell dishonesty. Whether any of that’s true is less important than the fact that he *believes* it is. He leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
 
-**The Tome** – Didn’t ask to be stolen, but isn’t handling it gracefully either. Less “arcane relic of ancient wisdom” and more “cursed notebook with a superiority complex and a taste for irony.” Equal parts dungeon master and passive-aggressive roommate.
-
+**The Tome** – Didn’t ask to be stolen, but certainly isn’t handling it gracefully either. Less “arcane relic of ancient wisdom” and more “cursed notebook with a superiority complex and a taste for irony.” It serves as your narrator, critic, and cosmic babysitter—equal parts dungeon master and passive-aggressive roommate.
+It comments on your every success with smug theatrical flair and on your every failure with venomous glee—especially at the end of a run, where its taunts land somewhere between eldritch roast and unskippable therapy session.
+You’ll grow to hate it. Which, of course, is exactly what it wants.
 ---
 
 ### **3.3 The Lost City**
