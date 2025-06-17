@@ -5,7 +5,9 @@
 **Tomebound** is a co-op (or single-player 😢) *roguelite* for fans of **dungeon crawlers** and **puzzle games** alike.
 
 > **Roguelite** – a game with procedurally generated runs, permadeath, and meta progression via classes, upgrades, or unlocks.
+
 > **Dungeon Crawler** – a game where you explore dungeons, fight enemies, and collect loot.
+
 > **Puzzle Game** – a game where you prove you're smarter than a locked door.
 
 ---
