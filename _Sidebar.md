@@ -1,24 +1,19 @@
 # 📚 RaRa Games Documentation
 
 ## 🎮 Game Design Documents
-- [[Tomebound GDD]]
+- [[Tomebound GDD - Overview]]
+- [[Tomebound GDD - Plazas]]
+- [[Tomebound GDD - Battlegrounds]]
+- [[Tomebound GDD - Gauntlets]]
+- [[Tomebound GDD - Observatories]]
+- [[Tomebound GDD - Items]]
+- [[Tomebound GDD - Skill Trees]]
+- [[Tomebound GDD - Relics]]
+- [[Tomebound GDD - Achievements]]
 
-## 🧩 Prototyping Shelf
-- [[Prototyping Shelf Overview]]
-- [[Placing Prefabs]]
-- [[Organizing Prefabs]]
-- [[Admin Tools]]
+## 🧩 RaRa Systems
+- [[RaRa_Prototyping System]]
+- [[RaRa_SpriteSystem]]
+- [[RaRa_AudioSystem]]
 
-## 🎨 RaRa Surfaces
-- [[Surface Overview]]
-- [[Customizing Look]]
-- [[Assigning Surface Types]]
-- [[Finalizing and Reverting]]
 
-## 🛠️ Backend / Advanced (Coming Soon)
-- [[Surface Material Pipeline]]
-- [[Editor Extensions]]
-
-## 🧠 Tips & Troubleshooting
-- [[Best Practices]]
-- [[Common Issues]]
