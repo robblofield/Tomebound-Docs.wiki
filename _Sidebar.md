@@ -1,4 +1,4 @@
-# 📚 RaRa Games Documentation
+# 📚 Tomebound Documentation
 
 ## 🎮 Game Design Documents
 - [[Tomebound GDD - Overview]]
