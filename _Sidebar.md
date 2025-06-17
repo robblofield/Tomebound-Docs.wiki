@@ -1,5 +1,8 @@
 # 📚 RaRa Prototyping System Docs
 
+## 🎮 Game Design Documents
+- [[Tomebound GDD]]
+
 ## 🧩 Prototyping Shelf
 - [[Prototyping Shelf Overview]]
 - [[Placing Prefabs]]
