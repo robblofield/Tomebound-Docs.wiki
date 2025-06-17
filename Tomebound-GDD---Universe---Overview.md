@@ -21,6 +21,7 @@ He takes his persona seriously (too seriously), speaks in cryptic fragments, and
 **The Tome** – Didn’t ask to be stolen, but certainly isn’t handling it gracefully either. Less “arcane relic of ancient wisdom” and more “cursed notebook with a superiority complex and a taste for irony.” It serves as your narrator, critic, and cosmic babysitter—equal parts dungeon master and passive-aggressive roommate.
 It comments on your every success with smug theatrical flair and on your every failure with venomous glee—especially at the end of a run, where its taunts land somewhere between eldritch roast and unskippable therapy session.
 You’ll grow to hate it. Which, of course, is exactly what it wants.
+
 ---
 
 ### **1.3 The Lost City**
