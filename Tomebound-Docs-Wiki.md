@@ -5,4 +5,4 @@ Welcome to the Tomebound documentation wiki! Game Design Docs are found in the `
 
 ### 1. Read the `Game Design Document` here -> [[Tomebound GDD - Overview]]
 
-If you're looking for documentation on a `RaRa_` System, check the sidebar in the systems section.
+If you're looking for documentation on a `RaRa_` System, check the sidebar in the `RaRa Systems` section.
