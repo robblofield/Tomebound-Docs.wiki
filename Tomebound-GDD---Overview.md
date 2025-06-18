@@ -553,8 +553,9 @@ This system:
 * Encourages players to **try unfamiliar gear** knowing it might become permanent
 * Supports **speedrun builds** and high-agency customization for experienced players
 ---
-# Conclusion
-That covers everything we're including in this overview GDD. There are further secondary-level GDDs that can be found in the sidebar of the [[Tomebound Docs Wiki]].
+# Further Content & Secondary-Level GDDs
+That covers everything we're including in this `overview GDD`. There are further `secondary-level GDDs` that can be found in the `sidebar` of the [[Tomebound Docs Wiki]].
+
 ---
 ![x-x end of document](https://github.com/user-attachments/assets/2e9b075d-7d9f-4e1f-8dc9-3699d1dc1ca8)
 
