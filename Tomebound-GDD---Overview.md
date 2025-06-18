@@ -63,6 +63,9 @@ Each **district concludes with a boss fight**, presenting a consistent challenge
 
 ---
 
+![1-4 four design pillars](https://github.com/user-attachments/assets/ba56110c-1a8d-4bd4-b5ca-bb7ee129573d)
+
+
 ### 1.4 Four Design Pillars
 
 Everything designed for *Tomebound* must serve at least one of these four pillars. Anything that doesn’t is out-of-scope.
@@ -93,6 +96,9 @@ Each run grants temporary upgrades and earns unlock points for permanent progres
 
 ---
 
+![1-5 intended audience](https://github.com/user-attachments/assets/ed00a86a-cf7e-42cc-a749-fc369787b246)
+
+
 ### 1.5 Intended Audience
 
 *Tomebound* is designed for players who enjoy:
@@ -107,6 +113,9 @@ Each run grants temporary upgrades and earns unlock points for permanent progres
 Aimed at both casual co-op fans and dedicated roguelite players.
 
 ---
+
+![1-6 target platforms](https://github.com/user-attachments/assets/d1a7ed7d-31b6-4e00-be56-94f983068da0)
+
 
 ### 1.6 Target Platforms
 
@@ -127,7 +136,10 @@ Aimed at both casual co-op fans and dedicated roguelite players.
 
 ---
 
-### 1.7 Document Scope & Team Usage
+![1-7 document scope](https://github.com/user-attachments/assets/d4d263e7-958a-4b43-9c40-34c6b0428865)
+
+
+### 1.7 Document Scope
 
 This Game Design Document supports cross-functional collaboration across the full development cycle.
 
@@ -140,6 +152,9 @@ This Game Design Document supports cross-functional collaboration across the ful
 > Each section is modular and should evolve with the project. Ownership is assigned by discipline leads.
 
 ---
+
+![2-0 gameplay overview](https://github.com/user-attachments/assets/419ff94e-157f-441f-95b0-8ccbdeb300dc)
+
 
 ## 2. Gameplay Overview
 ```mermaid
@@ -174,8 +189,9 @@ graph TD;
   J2 --> K[Return to Ruined Hub];
   K --> A;
 ```
+![2-1 district progression](https://github.com/user-attachments/assets/eafbc787-060f-4df3-a3ba-ee6ac9f803c0)
 
-## **2.1 – District Progression & Structure**
+## **2.1 – District Progression**
 
 The game progresses through four districts, each representing a phase of the cursed expedition through **The Lost City**. The districts unfold chronologically, following the lizard wizards' journey from their initial intrusion to their ultimate escape.
 
@@ -213,8 +229,11 @@ Each district:
 * Grants **unlock points** used for meta-progression and expanding future build options
 
 ---
-
+![2-2 gameplay breakdown](https://github.com/user-attachments/assets/c4117bb4-5fce-408c-8f95-240a7abcc36d)
 ## 2.2 Gameplay Breakdown
+---
+
+![2-2-1 combat](https://github.com/user-attachments/assets/3482cb9a-9fc4-4b0f-be46-679cfc1a6ac6)
 
 ### 2.2.1 Combat
 
@@ -282,8 +301,10 @@ Combat in *Tomebound* emphasizes **movement**, **spacing**, and **reactive timin
 
 ---
 
+![2-2-2 platforming](https://github.com/user-attachments/assets/adfba661-8288-42fd-968f-532a34dd2d9d)
 
-## **2.2.2 – Platforming & Traversal**
+
+## **2.2.2 – Platforming**
 
 Platforming in *Tomebound* emphasizes **timing, spatial awareness, and recovery under pressure**. These sequences are designed to add tension, reward clean movement, and create visual rhythm between combat and puzzle segments. Players must navigate hazards, moving terrain, and traversal puzzles while under light time pressure.
 
@@ -350,7 +371,10 @@ Epic-tier upgrades provide a **short-term regen bonus** to support recovery betw
 
 ---
 
-## **2.2.3 – Puzzle Gameplay**
+![2-2-3 puzzles](https://github.com/user-attachments/assets/001222e4-bd73-4f09-b7a6-98e5c43332aa)
+
+
+## **2.2.3 – Puzzles**
 
 Puzzle encounters in *Tomebound* emphasize **observation, logic, and teamwork**. These segments provide structured cerebral challenges that require input and coordination from **both lizard wizards**—whether in co-op or single-player switching.
 
@@ -439,6 +463,9 @@ Intellect upgrades reward smart play with **utility, stealth, and economy-breaki
 
 ---
 
+![2-3 game progression](https://github.com/user-attachments/assets/b701c7f2-7e89-43e9-bc71-e8f4ab4f2c85)
+
+
 ## **2.3 – Game Progression**
 
 *Tomebound* features two core progression systems: **run-based upgrades**, which reset at the end of a session, and **permanent character upgrades**, which persist between runs and accumulate over time. These systems work together to reward mastery, encourage experimentation, and support long-term player expression.
@@ -495,4 +522,5 @@ This system:
 * Supports **speedrun builds** and high-agency customization for experienced players
 ---
 
+![x-x end of document](https://github.com/user-attachments/assets/2e9b075d-7d9f-4e1f-8dc9-3699d1dc1ca8)
 
