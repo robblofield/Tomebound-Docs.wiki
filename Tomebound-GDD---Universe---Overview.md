@@ -23,6 +23,7 @@ Their rivalry, and lifelong refusal to work together, becomes the ironic foundat
 
 He’s fascinated by ancient mechanisms, obscure devices, and the overly complicated ways lost civilizations used to open doors. He asserts he could comprehensively explain the workings of a flux channel inverter... just not in any terms you could decipher. Once an overlooked archivist, he rebranded himself as "Quill" (almost certainly from something less memorable),  after one too many footnotes got ignored by his peers. Despite his dry wit and unshakable belief in his own intellect, he’s not entirely without self-awareness.
 > *"I am a lovable rogue, and I am aware of this" - Quill, explaining why the jungle hotel left him a mint on the pillow*
+
 His goggles stay polished, his coat meticulously pressed in quiet hope that someone, somewhere, might turn him into a Funko Pop.
 
 ---
@@ -32,6 +33,7 @@ His goggles stay polished, his coat meticulously pressed in quiet hope that some
 
 He communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. What began as a phase (so his parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests he might eat your cat under a blood moon.
 > *"They buried it wrong. That’s why it still writhes." - Nyx, on why stores shouldn't pack your groceries for you"*
+
 He takes his persona seriously, speaks in cryptic fragments, and insists he can smell deceitful intentions. Whether any of that’s true is less important than the fact that he *believes* it is. He leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
 
 ---
