@@ -157,41 +157,7 @@ This Game Design Document supports cross-functional collaboration across the ful
 
 
 ## 2. Gameplay Overview
-```mermaid
-graph TD;
 
-  A[Ruined Hub] --> B1[Explore Ruins];
-  A --> B2[Read Lore];
-  A --> B3[View Cosmetics/Trophies];
-
-  B1 --> C[Enter District];
-  B2 --> C;
-  B3 --> C;
-
-  C --> D[Mandatory Plaza 1];
-
-  D --> E{Choose Level Type};
-  E --> F1[Battleground];
-  E --> F2[Gauntlet];
-  E --> F3[Observatory];
-  E --> F4[Treasury];
-
-  F1 --> G[Mandatory Plaza 2];
-  F2 --> G;
-  F3 --> G;
-  F4 --> G;
-
-  G --> H{**Plaza > Choose Level > Plaza...** Repeat gameplay loop until all procedurally assigned Plazas are beaten};
-  H --> I[Merchant's Market];
-  I --> I1{Challenge District Boss}
-  H --> I4{Fail}
-  I --> I2{Succeed};
-  I2 --> I3[Unlock Next District];
-  I3 --> J[Earn Unlock Points];
-  J --> J2[Spend Points on Permanent Upgrades];
-  J2 --> K[Return to Ruined Hub];
-  K --> A;
-```
 ```mermaid
 graph TD;
 
@@ -206,64 +172,15 @@ graph TD;
   B3 --> C;
 
   %% Start of District
-  C --> D[Mandatory Plaza 1];
-
-  %% First Choice
-  D --> E{Choose Level Type};
-  E --> F1[Battleground];
-  E --> F2[Gauntlet];
-  E --> F3[Observatory];
-  E --> F4[Treasury];
-
-  %% Second Plaza
-  F1 --> G[Mandatory Plaza 2];
-  F2 --> G;
-  F3 --> G;
-  F4 --> G;
-
-  %% Loop Explanation
-  G --> H["**Repeat: Plaza → Optional Level → Plaza...**  Continue this loop until all procedurally-assigned Plaza stages in the district are completed."];
-
-  %% Merchant and Boss
-  H --> I[Merchant's Market];
-  I --> J{District Boss Encounter};
-
-  %% Branch: Boss Outcome
-  J --> K1[Defeated Boss];
-  J --> K2[Boss Defeats You];
-
-  %% Success Path
-  K1 --> L1[Unlock Next District];
-  L1 --> L2[Earn Unlock Points];
-  L2 --> L3[Spend Points on Permanent Upgrades];
-  L3 --> L4[Return to Ruined Hub];
-  L4 --> A;
-
-  %% Failure Path
-  K2 --> M[Run Ends – Return to Ruined Hub];
-  M --> A;
-
-```
-```mermaid
-graph TD;
-
-  %% Ruined Hub Options
-  A[Ruined Hub] --> B1[Explore Ruins];
-  A --> B2[Read Lore];
-  A --> B3[View Cosmetics/Trophies];
-
-  %% Entry Point
-  B1 --> C[Enter District];
-  B2 --> C;
-  B3 --> C;
-
-  %% Start of District
-  C --> D[Mandatory Plaza 1];
+  C --> D1[Mandatory Plaza 1];
 
   %% Early Death Fork
-  D --> Z1[Player Defeated ☠️];
+  D1 --> Z1[Player Defeated ☠️];
   Z1 --> Z2[Run Ends – Return to Ruined Hub];
   Z2 --> A;
+
+  %% Success Fork
+  D1 --> D[Plaza Completed 🏆]
 
   %% First Choice
   D --> E{Choose Level Type};
