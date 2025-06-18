@@ -3,6 +3,6 @@
 
 Welcome to the Tomebound documentation wiki! Game Design Docs are found at the top of the list.
 
-The main `Game Design Document` can be found here - [[Tomebound GDD - Overview]]
+1. Read the `Game Design Document` here -> [[Tomebound GDD - Overview]]
 
 If you're looking for documentation on a `RaRa_` System, check the sidebar in the systems section.
