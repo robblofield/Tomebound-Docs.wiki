@@ -1,6 +1,10 @@
 # Tomebound Game Design Document - Universe - Overview
 
-## **1. The World of Tomebound**
+![1-0 tomebound universe](https://github.com/user-attachments/assets/76ee5241-cc9c-4628-9f3d-b1b7e1032d2c)
+
+## **1.0 The Tomebound Universe**
+![1-1 narrative themese](https://github.com/user-attachments/assets/22762f73-5306-4632-933e-1f7f2cb2ad03)
+
 
 ### **1.1 Narrative and Themes**
 
@@ -9,6 +13,8 @@
 Their rivalry, and lifelong refusal to work together, becomes the ironic foundation for the game’s core theme: **collaboration through conflict**. The tone is **whimsical and playful**, but the characters themselves are **deadpan, begrudging, and thoroughly bitter about their magical predicament**.
 
 ---
+
+![1-2 cast of characters](https://github.com/user-attachments/assets/dd381513-110c-409f-b6bd-4b6cad6dda81)
 
 ### **1.2 Cast of Characters**
 
@@ -56,6 +62,8 @@ You’ll grow to hate it. Which, of course, is exactly what it wants.
 
 
 ---
+![1-3 the lost city](https://github.com/user-attachments/assets/a1d3be21-108f-48ff-8b1d-b1568ce51e7c)
+
 
 ### **1.3 The Lost City**
 
@@ -65,7 +73,9 @@ By a wonderfully tidy bit of narrative convenience, they built **entire chambers
 
 ---
 
-### **1.4 Wider Lore and Worldbuilding**
+![1-4 lore and worldbuilding](https://github.com/user-attachments/assets/8e41cfc8-87e4-420e-8b63-58854c799f7b)
+
+### **1.4 Lore and Worldbuilding**
 
 The journey through **Midday, Dusk, Midnight, and Dawn** reflects a descent into instability—as time fractures and reality folds in on itself.
 
@@ -75,12 +85,11 @@ Naturally, the elites began carving it up and selling bits to the lower district
 
 On the plus side: **perfect conditions for a roguelite**.
 
-
-Absolutely! Here's your full **Section 3.5 – Loot, Items, Perks, and Collectibles**, now updated with the **Torchsong Blade** in place and polished for clean pasting into your GDD:
-
 ---
 
-### **1.5 Loot, Items, Perks, and Collectibles**
+![1-5 loot items prks more](https://github.com/user-attachments/assets/91dbff6b-f2e3-446b-83e4-74e7dd58b0c5)
+
+### **1.5 Loot, Items, Perks, and More**
 
 In *Tomebound*, loot is more than just functional—it’s **storytelling through gear**. Every weapon, amulet, and relic carries a blend of **gameplay utility**, **worldbuilding flavor**, and **implied history**.
 
@@ -99,6 +108,8 @@ Each item contributes to the tone and lore of the world through:
 Loot becomes a secondary form of storytelling, reflecting the long-dead civilization’s obsessions, mistakes, and magical overengineering. Players can **equip weapons and amulets** for active benefits, and collect **relics** for completion or curiosity.
 
 ---
+![1-6 sample items tabe](https://github.com/user-attachments/assets/da0047d8-b40b-4562-9a88-0b744df43e4e)
+
 
 ### **1.6 Sample Items Table**
 
