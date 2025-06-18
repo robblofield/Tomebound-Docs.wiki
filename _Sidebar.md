@@ -1,5 +1,5 @@
 # 📚 Tomebound Documentation
-- [[Tomebound Documentation ‐ Homepage]]
+- [[Tomebound Docs Wiki]]
 
 ## 🎮 Game Design Documents
 - [[Tomebound GDD - Overview]]
