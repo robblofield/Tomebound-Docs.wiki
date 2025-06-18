@@ -1,4 +1,4 @@
-# 📚 Tomebound Documentation
+# 📚 Tomebound Docs Wiki
 - [[Tomebound Docs Wiki]]
 
 ## 🎮 Game Design Documents
