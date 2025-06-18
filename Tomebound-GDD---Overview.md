@@ -1,5 +1,6 @@
-# Tomebound – Game Design Document - Overview
 
+# Tomebound – Game Design Document - Overview
+![1_0 - Introduction](https://github.com/user-attachments/assets/0148f7b5-8ebc-4095-9f7b-e543dee92e06)
 ## 1. Introduction
 
 **Tomebound** is a co-op (or single-player 😢) *roguelite* for fans of **dungeon crawlers** and **puzzle games** alike.
@@ -11,6 +12,9 @@
 > **Puzzle Game** – a game where you prove you're smarter than a locked door.
 
 ---
+
+![1_1 - Game Synopsis](https://github.com/user-attachments/assets/4b2f6282-53d0-427e-a2af-fc9c95724fe9)
+
 
 ### 1.1 Game Synopsis
 
@@ -28,6 +32,8 @@ Victory unlocks the next district permanently and earns you valuable unlock poin
 
 ---
 
+![1-2 - Level Types](https://github.com/user-attachments/assets/9fa27ac8-ea2c-4e53-8e0b-b95af13ae896)
+
 ### 1.2 Level Types
 
 | **Level Type**            | **Description**                                                                                                                                                               |
@@ -40,6 +46,9 @@ Victory unlocks the next district permanently and earns you valuable unlock poin
 | **The Merchant’s Market** | A shop space. Spend your treasure on run-specific upgrades, if they’re in stock.                                                                                              |
 
 ---
+
+![1-3 core gameplay structure](https://github.com/user-attachments/assets/16521872-9264-4865-b160-da69ccb5832e)
+
 
 ### 1.3 Core Gameplay Structure
 
