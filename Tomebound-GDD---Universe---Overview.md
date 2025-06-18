@@ -3,7 +3,12 @@
 ![1-0 tomebound universe](https://github.com/user-attachments/assets/76ee5241-cc9c-4628-9f3d-b1b7e1032d2c)
 
 ## **1.0 The Tomebound Universe**
+
+This secondary-level GDD relates only to game content relating to the world of Tomebound and its inhabitants (past and present) and how storytelling is achieved in the game and a feel of the tone used in telling that story.
+
 ![1-1 narrative themese](https://github.com/user-attachments/assets/22762f73-5306-4632-933e-1f7f2cb2ad03)
+
+
 
 
 ### **1.1 Narrative and Themes**
