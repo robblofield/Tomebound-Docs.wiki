@@ -12,15 +12,48 @@ Their rivalry, and lifelong refusal to work together, becomes the ironic foundat
 
 ### **1.2 Cast of Characters**
 
-**Lyric** – A steampunk lizard wizard with gold-rimmed, gear-shaped goggles—possibly prescription, but more likely just for appearances. He’s obsessed with ancient machinery and forgotten tech, always theorizing, never admitting when he's wrong. If they ever made a Funko Pop of him, he’d pre-order two: one to display, one to critique the accuracy of the paintwork.
-He likes to believe he’s a brilliant, poetic intellect—part bard, part battle-savant—but his “lyrical” tendencies are more self-styled than real. The name *Lyric* is almost certainly a rebrand from something less memorable. How tragic…
+#### **Quill** – A steampunk lizard wizard and self-styled adventurer-scholar.
+`scientist` `tinkerer` `luckier-than-he-deserves-to-be`
 
-**Nyx** – A lizard wizard with a flair for the occult and a wardrobe full of bones. He communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. What began as a phase (so his parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests he might eat your cat under a blood moon.
-He takes his persona seriously (too seriously), speaks in cryptic fragments, and insists he can smell dishonesty. Whether any of that’s true is less important than the fact that he *believes* it is. He leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
+He’s fascinated by ancient mechanisms, obscure devices, and the overly complicated ways lost civilizations used to open doors. He asserts he could comprehensively explain the workings of a flux channel inverter... just not in any terms you could decipher. Once an overlooked archivist, he rebranded himself as "Quill" (almost certainly from something less memorable),  after one too many footnotes got ignored by his peers. Despite his dry wit and unshakable belief in his own intellect, he’s not entirely without self-awareness.
+> *"I am a lovable rogue, and I am aware of this" - Quill, explaining why the jungle hotel left him a mint on the pillow*
+His goggles stay polished, his coat meticulously pressed in quiet hope that someone, somewhere, might turn him into a Funko Pop.
 
-**The Tome** – Didn’t ask to be stolen, but certainly isn’t handling it gracefully either. Less “arcane relic of ancient wisdom” and more “cursed notebook with a superiority complex and a taste for irony.” It serves as your narrator, critic, and cosmic babysitter—equal parts dungeon master and passive-aggressive roommate.
-It comments on your every success with smug theatrical flair and on your every failure with venomous glee—especially at the end of a run, where its taunts land somewhere between eldritch roast and unskippable therapy session.
+---
+
+#### **Nyx** – A lizard wizard with a flair for the occult and a wardrobe full of bones.
+`biologist` `druid-adjacent` `in-it-for-the-nightmares`
+
+He communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. What began as a phase (so his parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests he might eat your cat under a blood moon.
+> *"They buried it wrong. That’s why it still writhes." - Nyx, on why stores shouldn't pack your groceries for you"*
+He takes his persona seriously, speaks in cryptic fragments, and insists he can smell deceitful intentions. Whether any of that’s true is less important than the fact that he *believes* it is. He leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
+
+---
+
+#### **The Tome** – Didn’t ask to be stolen, but certainly isn’t handling it gracefully either.
+
+`omniscient` `back-seat gamer` `first edition, final word`
+
+Less *arcane relic of ancient wisdom* and more *cursed notebook with a superiority complex and a taste for irony.* It serves as your narrator, critic, and cosmic babysitter—equal parts dungeon master and passive-aggressive roommate.
+It comments on your every success with smug theatrical flair, and on your every failure with venomous glee—especially at the end of a run, where its taunts land somewhere between eldritch roast and unskippable therapy session from your unwanted life coach.
 You’ll grow to hate it. Which, of course, is exactly what it wants.
+
+---
+
+##### **End-of-Run Zingers from The Tome**
+
+> *"I recorded your bravery in the margins. Very small margins."*
+> — The Tome, offering feedback no one asked for.
+
+> *"Technically, you did make progress. Emotionally? That’s between you and the mirror."*
+> — The Tome, looking on the bright side.
+
+> *"Your death was foretold. I just didn't think you'd make it so easy to underline."*
+> — The Tome, delivering a prophetic roast.
+
+> *"A bold strategy. Experimentation is never a bad thing. Let’s mark it down as... interpretive."*
+> — The Tome, on your run choices.
+
 
 ---
 
