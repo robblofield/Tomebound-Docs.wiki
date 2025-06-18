@@ -13,6 +13,7 @@ This secondary-level GDD relates only to game content relating to the `puzzles` 
 #### **"The Ancient Scales"**
 
 **Puzzle Type:** Deduction / Weight Comparison
+
 **District:** Midday / Dusk
 
 ---
