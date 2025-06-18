@@ -1,6 +1,7 @@
 
 # Tomebound – Game Design Document - Overview
-![1_0 - Introduction](https://github.com/user-attachments/assets/0148f7b5-8ebc-4095-9f7b-e543dee92e06)
+![1-0 introduction](https://github.com/user-attachments/assets/c574fa27-988b-4549-8523-57a74b2e4de6)
+
 ## 1. Introduction
 
 **Tomebound** is a co-op (or single-player 😢) *roguelite* for fans of **dungeon crawlers** and **puzzle games** alike.
@@ -13,7 +14,8 @@
 
 ---
 
-![1_1 - Game Synopsis](https://github.com/user-attachments/assets/4b2f6282-53d0-427e-a2af-fc9c95724fe9)
+![1-1 game synopsis](https://github.com/user-attachments/assets/d1091add-a1c7-40cc-b43f-88eaccd19242)
+
 
 
 ### 1.1 Game Synopsis
