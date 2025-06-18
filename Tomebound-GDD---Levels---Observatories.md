@@ -1,7 +1,15 @@
 # Tomebound Game Design Document - Levels - Observatories
+![1-0 observatory puzzle index](https://github.com/user-attachments/assets/034cf74c-094d-457e-93c2-ea83fa8c349a)
 
-## Observatory Puzzle Index
-### Puzzle Type: Deduction
+## 1.0 Observatory Puzzle Index
+
+This secondary-level GDD relates only to game content relating to the `puzzles` found in `Observatory` levels of Tomebound. In the following pages you will find designs/ideas for puzzles that could be built for the game. They are sorted by `puzzle type` initially, and then alphabetically by their short descriptive title.
+
+---
+![1-1 puzzle type deduction](https://github.com/user-attachments/assets/f1878f47-2db3-4586-8dc9-72573a3d9877)
+
+
+### 1.1 Puzzle Type: Deduction
 #### **"The Ancient Scales"**
 
 **Puzzle Type:** Deduction / Weight Comparison
