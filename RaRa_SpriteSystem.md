@@ -26,8 +26,13 @@ flowchart TD
     D --> E["🎯 Character Profile (ScriptableObject)"]
     E --> F["🎮 Runtime Animation System"]
 
-    style A fill:#ffe,stroke:#333,stroke-width:1px
-    style F fill:#bbf,stroke:#333,stroke-width:1px
+    style A fill:#f3f3f3,stroke:#222,stroke-width:1px,color:#111
+    style B fill:#e0f7fa,stroke:#222,stroke-width:1px,color:#111
+    style C fill:#e8f5e9,stroke:#222,stroke-width:1px,color:#111
+    style D fill:#fff3e0,stroke:#222,stroke-width:1px,color:#111
+    style E fill:#ede7f6,stroke:#222,stroke-width:1px,color:#111
+    style F fill:#d1c4e9,stroke:#222,stroke-width:1px,color:#111
+
 ```
 
 ---
