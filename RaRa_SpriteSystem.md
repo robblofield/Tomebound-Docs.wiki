@@ -69,5 +69,5 @@ This flexibility allows desginers to:
 - Slice entire folders of sprite sheets, even across characters.
 - Assign dozens of animations in one session via the Editor.
 
-Please proceed to the [[RaRa_SpriteSystem - RaRa Sprite Renamer]] User Guide
+➡️ Proceed to the [[RaRa_SpriteSystem - RaRa Sprite Renamer]] User Guide
 
