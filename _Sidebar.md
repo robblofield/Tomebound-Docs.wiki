@@ -18,6 +18,7 @@
 - [[Tomebound GDD - Misc - Achievements]]
 
 ## 🧩 RaRa Systems
+- [[**ReadMe** Building New `RaRa Systems` - Guide]]
 - [[RaRa_Prototyping System]]
 - [[RaRa_SpriteSystem]]
 - [[RaRa_AudioSystem]]
