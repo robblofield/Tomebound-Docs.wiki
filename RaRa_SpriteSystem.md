@@ -13,6 +13,23 @@ The **RaRa Character Sprite System** is a streamlined, editor-integrated toolset
 
 Each tool is designed to reduce manual work, enforce naming and slicing standards, and support batch processing wherever possible.
 
+
+---
+
+## Workflow Diagram
+
+```mermaid
+flowchart TD
+    A["🎨 Artist-Provided Spritesheets (.png)<br>(2/4/8 directional)"] --> B["🧾 RaRa Sprite Renamer Tool<br>(1 character, multi-action/direction)"]
+    B --> C["✂️ RaRa Sprite Slicing Tool<br>(multi-character/action/direction)"]
+    C --> D["🎛️ RaRa Sprite Profile Editor<br>(1 character, multi-action/direction)"]
+    D --> E["🎯 Character Profile (ScriptableObject)"]
+    E --> F["🎮 Runtime Animation System"]
+
+    style A fill:#ffe,stroke:#333,stroke-width:1px
+    style F fill:#bbf,stroke:#333,stroke-width:1px
+```
+
 ---
 
 ## Supported Formats
@@ -49,19 +66,5 @@ This flexibility allows teams to:
 - Slice entire folders of sprite sheets, even across characters.
 - Assign dozens of animations in one session via the Editor.
 
----
 
-## Workflow Diagram
-
-```mermaid
-flowchart TD
-    A["🎨 Artist-Provided Spritesheets (.png)<br>(2/4/8 directional)"] --> B["🧾 RaRa Sprite Renamer Tool<br>(1 character, multi-action/direction)"]
-    B --> C["✂️ RaRa Sprite Slicing Tool<br>(multi-character/action/direction)"]
-    C --> D["🎛️ RaRa Sprite Profile Editor<br>(1 character, multi-action/direction)"]
-    D --> E["🎯 Character Profile (ScriptableObject)"]
-    E --> F["🎮 Runtime Animation System"]
-
-    style A fill:#ffe,stroke:#333,stroke-width:1px
-    style F fill:#bbf,stroke:#333,stroke-width:1px
-```
 
