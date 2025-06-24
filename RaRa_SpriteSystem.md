@@ -1,5 +1,5 @@
 
-# RaRa Sprite System
+# Sprite System Guide for Designers
 
 ## Overview
 
@@ -52,8 +52,6 @@ Designers can mix and match formats per character based on gameplay needs. For e
 - A player character might use the full 8-directional set
 - A simple trap or object could use just `Left` and `Right`
 
-> 🔁 All tools in the RaRa pipeline are direction-aware and will automatically recognize any of the supported formats as long as naming is consistent.
-
 ---
 
 ## 🔁 Batch Processing Support
@@ -66,7 +64,7 @@ The RaRa system supports batch processing for large sets of sprites — across m
 | **Slicer**  | ✅ Yes                        | ✅ Yes             | ✅ Yes                | Processes any number of correctly named spritesheets.                 |
 | **Editor**  | ❌ One character at a time     | ✅ Yes             | ✅ Yes                | Edits the profile for one character, but supports assigning many actions/directions. |
 
-This flexibility allows teams to:
+This flexibility allows desginers to:
 - Rename an entire set of animations (e.g., all `Run`, `Idle`, `Jump` directions) in one go.
 - Slice entire folders of sprite sheets, even across characters.
 - Assign dozens of animations in one session via the Editor.
