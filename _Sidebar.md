@@ -23,7 +23,7 @@
 - [[RaRa_SpriteSystem]]
   - [[RaRa_SpriteSystem - RaRa Sprite Renamer]]
   - [[RaRa_SpriteSystem - RaRa Sprite Slicer]]
-  - [[RaRa_SpriteSystem - RaRa Sprite Editor]]
+  - [[RaRa_SpriteSystem ‐ RaRa Sprite Profile Editor]]
 - [[RaRa_AudioSystem]]
 
 
