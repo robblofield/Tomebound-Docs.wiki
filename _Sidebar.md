@@ -22,6 +22,7 @@
 - [[RaRa_Prototyping System]]
 - [[RaRa_SpriteSystem]]
   - [[RaRa_SpriteSystem - RaRa Sprite Renamer]]
+  - [[RaRa_SpriteSystem - RaRa Sprite Slicer]]
 - [[RaRa_AudioSystem]]
 
 
