@@ -157,6 +157,4 @@ This data drives runtime character animation systems.
 
 ## Next Steps
 
-✅ Use this profile in your runtime systems by assigning it to a `CharacterAnimator`, `SpriteRendererController`, or any system that consumes directional sprite animations.
-
-> All tools in this pipeline are designed to interoperate and streamline the designer workflow — no manual coding required.
+This concludes the front-end workflow for bringing sprites into the engine and assigning them to characters. The next step involves hooking up the sprites stored in your new character profile to an actual entity in the game so that they can be handled by the `RaRa_SpriteCharacterDisplay.cs` game object that sits on it. The documentation for that process is handled in a separate file.
