@@ -120,6 +120,6 @@ Renamed files will:
 
 ## Next Step
 
-➡️ Proceed to the [RaRa Sprite Slicer Tool – User Guide](RaRa_SpriteSlicerUserGuide.md)  
+➡️ Proceed to the [[RaRa_SpriteSystem - RaRa Sprite Slicer]] user guide. 
 to automatically slice these renamed files into animation frames.
 
