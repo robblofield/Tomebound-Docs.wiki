@@ -107,6 +107,5 @@ Examples:
 
 ## Next Step
 
-➡️ Proceed to the [RaRa Sprite Profile Editor – User Guide](RaRa_SpriteProfileEditorUserGuide.md)  
-to assign sliced animations to character profiles.
+➡️ Proceed to the [[RaRa_SpriteSystem - RaRa Sprite Profile Editor]] User Guide to assign sliced animations to character profiles.
 
