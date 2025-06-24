@@ -11,7 +11,7 @@ The **RaRa Character Sprite System** is a streamlined, editor-integrated toolset
 | **Slicer**  | Automatically slices horizontal-row spritesheets into individual frames.|
 | **Editor**  | Maps animation frames to directional action slots in character profiles.|
 
-Each tool is designed to reduce manual work, enforce naming and slicing standards, and support batch processing wherever possible.
+Each tool is designed to reduce manual work, enforce naming and slicing standards, and support batch processing wherever possible. A walkthrough guide continues via the link at the end of this page.
 
 
 ---
