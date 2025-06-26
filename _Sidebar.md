@@ -26,5 +26,5 @@
   - [[RaRa_SpriteSystem ‐ RaRa Sprite Profile Editor]]
 - [[RaRa_AudioSystem]]
 - [[RaRa_UpgradeSystem]]
-
+  - [[RaRa_UpgradeSystem ‐ RaRa_UpgradeCardProfile.cs]]
 
