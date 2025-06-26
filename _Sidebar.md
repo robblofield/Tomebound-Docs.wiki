@@ -25,5 +25,6 @@
   - [[RaRa_SpriteSystem - RaRa Sprite Slicer]]
   - [[RaRa_SpriteSystem ‐ RaRa Sprite Profile Editor]]
 - [[RaRa_AudioSystem]]
+- [[RaRa_UpgradeSystem]]
 
 
