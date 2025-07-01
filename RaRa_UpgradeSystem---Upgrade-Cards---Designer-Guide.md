@@ -92,3 +92,5 @@ _"Do you feel lucky, punk?"_
 ---
 
 Design tip: Think in **tradeoffs, synergies, and archetypes** — not just numbers!
+
+#### Go To [[RaRa_UpgradeSystem - Stat Enums]] to see the stats you can work into a card
