@@ -67,8 +67,8 @@ Here are tables of all the `Stat Enums` used by the upgrade system. Use these fo
 | Life Steal       | Percentage of dealt damage returned as health                    | multiplier         |
 | Blood Reward     | Grants flat HP on enemy kill                                     | flat ++/--         |
 | Critical Heal    | Grants flat HP on critical hit                                   | flat ++/--         |
-| Enemy Drain      | Restore HP based on damage dealt                                 | level x (of x)     |
-
+| Health Buffer   | Adds temporary HP after healing or on entering a new room              | flat ++/--         |
+| Death Defy      | Survive fatal damage with 1 HP. Triggers once per room per level       | level x (of x)     |                     
 ---
 
 #### 🛡️ Defense
@@ -79,7 +79,6 @@ Here are tables of all the `Stat Enums` used by the upgrade system. Use these fo
 | Auto Block       | Chance to auto-block incoming attacks                      | multiplier         |
 | Status Resist    | Chance to resist or reduce duration of status effects      | multiplier         |
 | Damage Return    | Returns a portion of damage taken back to the attacker     | multiplier         |
-| Parry Window     | Increases the timing window for perfect blocks or parries  | level x (of x)     |
 | Block Assist     | Adds visual or timing aid for perfect block/parry windows  | level x (of x)     |
 
 ---
@@ -92,6 +91,12 @@ Here are tables of all the `Stat Enums` used by the upgrade system. Use these fo
 | Dodge Range      | Distance covered during a dodge                              | level x (of x)     |
 | Dodge Count      | Number or fluidity of consecutive dodges allowed             | level x (of x)     |
 | Desperate Sprint | Speed boost when falling below a low HP threshold            | multiplier         |
+
+| Health Buffer   | Adds temporary HP after healing or on entering a new room              | flat ++/--         |
+| Death Defy      | Survive fatal damage with 1 HP. Triggers once per room per level       | level x (of x)     |
+
+---
+
 
 ---
 
@@ -135,7 +140,6 @@ Here are tables of all the `Stat Enums` used by the upgrade system. Use these fo
 | False Wall      | Highlights fake walls that hide alternate routes or shortcuts          | level x (of x)     |
 
 ---
-
 
 
 
