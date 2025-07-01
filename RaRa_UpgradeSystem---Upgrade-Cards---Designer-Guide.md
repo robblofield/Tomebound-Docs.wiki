@@ -58,7 +58,7 @@ Each **buff or nerf** is assigned a point value based on:
 
 ---
 
-## 💥 Overcapped Stats (Stacking Score)
+## 💥 Overcapped Stats
 
 If a stat exceeds the top tier, treat it as **multiple stacked boosts**:
 
