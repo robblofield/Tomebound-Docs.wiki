@@ -27,4 +27,5 @@
 - [[RaRa_AudioSystem]]
 - [[RaRa_UpgradeSystem]]
   - [[RaRa_UpgradeSystem ‐ RaRa_UpgradeCardProfile.cs]]
+  - [[RaRa_UpgradeSystem - Upgrade Cards - Designer Guide]]
     - [[RaRa_UpgradeSystem - Stat Enums]]
