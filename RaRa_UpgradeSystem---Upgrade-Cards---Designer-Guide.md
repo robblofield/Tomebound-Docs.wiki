@@ -1,7 +1,7 @@
 # 🛠️ RaRa Upgrade Card Design Guide
 
 This guide explains how to build, balance, and score upgrade cards using the **Buff/Nerf Matrix** system.  
-It ensures consistency and fairness across your upgrade ecosystem while supporting creative, theme-driven card design.
+It ensures consistency and fairness across the upgrade ecosystem while supporting creative, theme-driven card design.
 
 ---
 
