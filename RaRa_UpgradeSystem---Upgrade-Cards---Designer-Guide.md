@@ -74,6 +74,8 @@ If a stat exceeds the top tier, treat it as **multiple stacked boosts**:
 
 _"Do you feel lucky, punk?"_
 
+> When used the `Perfect Parry` window becomes `significantly smaller`, but your damage on `Critical Hits` becomes WILD!
+
 ### ✅ Buffs
 | Stat         | Delivery      | Value | Score |
 |--------------|---------------|-------|--------|
