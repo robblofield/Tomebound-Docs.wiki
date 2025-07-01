@@ -9,7 +9,7 @@ It ensures consistency and fairness across the upgrade ecosystem while supportin
 
 - Each card can have **up to 3 Buffs** and **up to 3 Nerfs**
 - Buffs and Nerfs **do not have to be equal** in number
-- Cards with only nerfs are allowed, but should be **rare and thematic**
+- Cards with only nerfs are allowed, but should be ** very rare** with solid design justification
 - Final card score is calculated as:  
   **🟢 Total Buff Score – 🔴 Total Nerf Score = 🧮 Final Score**
 
