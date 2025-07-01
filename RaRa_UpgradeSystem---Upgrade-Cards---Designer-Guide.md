@@ -34,7 +34,7 @@ Each **buff or nerf** is assigned a point value based on:
 
 ---
 
-## 📦 Valid Delivery Types (Designer-Friendly)
+## 📦 Valid Delivery Types
 
 | Delivery Type        | Description                                                                 |
 |----------------------|-----------------------------------------------------------------------------|
