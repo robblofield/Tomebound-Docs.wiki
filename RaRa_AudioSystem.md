@@ -97,13 +97,12 @@ flowchart TD
     I["User Settings / Preferences"]
 
     A --> D
-    B --> D
+    B --> A
     D --> E
     D --> G
     C --> D
     C --> I
     D --> H
-    F --> A
     F --> B
 ```
 
