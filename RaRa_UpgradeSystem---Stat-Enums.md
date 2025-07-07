@@ -108,7 +108,7 @@ Here are tables of all the `Stat Enums` used by the upgrade system. Use these fo
 |-----------------|------------------------------------------------------------------------|--------------------|
 | Loot Quality    | Chance for better-quality loot drops                                   | multiplier         |
 | Trap Avoidance  | Chance to negate traps or reduce their damage                          | level x (of x)     |
-| Enemy Miss      | Reduces enemy hit chance                                               | multiplier         |
+| Evasion         | Reduces enemy hit chance                                               | multiplier         |
 | Coin Magnet     | Enemies drop more coins on death                                       | multiplier         |
 | Cheap Shot      | Critical hits have a chance to also stun the enemy briefly             | level x (of x)     |
 | Treasure Sense  | Detects nearby hidden loot or treasure rooms                           | level x (of x)     |
