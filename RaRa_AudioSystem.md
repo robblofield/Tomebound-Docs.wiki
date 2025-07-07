@@ -7,14 +7,14 @@
 ├── Scripts/
 │   ├── AudioData/
 │   │   ├── RaRa_AudioLibraryData.cs            # Data: Global definitions for all sound assets
-│   │   └── RaRa_AudioProfile.cs                # Profile: Defines settings for individual sound types or groups
+│   │   └── RaRa_AudioProfile.cs                # Profile: Defines settings for individual sounds
 │   ├── AudioRuntime/
 │   │   ├── RaRa_AudioManager.cs                # Manager: Central entry point for system coordination
 │   │   └── RaRa_AudioPlaybackSystem.cs         # System: Handles playback logic using pooled AudioSources
 │   ├── AudioUtils/
-│   │   └── RaRa_AudioRandomizationUtility.cs   # Utility: Pitch/volume randomization, clip selection
+│   │   └── RaRa_AudioRandomizationUtility.cs   # Utility: Tools for pitch/volume randomization, clip selection
 ├── Scriptable Objects/
-│   └── [Instances of AudioProfile and LibraryData SOs]
+│   └── [Instances of AudioProfile and LibraryData SO .Asset files]
 ├── Editor/
 │   └── RaRa_AudioLibraryEditorWindow.cs        # EditorWindow: Custom UI for managing sound assets and previewing clips
 ```
@@ -47,6 +47,40 @@
 - Integrate with player preferences for adjusting volume levels
 
 ---
+
+### Likely Methods to Introduce
+
+```csharp
+    // Plays a one-shot sound attached to a GameObject (e.g., footsteps, UI clicks)
+    public void PlayOneShot(RaRa_AudioProfile profile, Transform source) { }
+
+    // Plays a one-shot sound with manual volume and pitch overrides (e.g., randomized or unique playback)
+    public void PlayOneShot(RaRa_AudioProfile profile, Transform source, float volume, float pitch) { }
+
+    // Plays a one-shot sound at a specific world position (e.g., explosion, environment sounds)
+    public void PlayOneShotAtPosition(RaRa_AudioProfile profile, Vector3 position) { }
+
+    // Plays a looping sound attached to a GameObject (e.g., water rippling, wind)
+    public AudioSource PlayLoop(RaRa_AudioProfile profile, Transform source) { return null; }
+
+    // Stops a looping sound manually (e.g., Rune gate turned off, fire extinguished)
+    public void StopLoop(AudioSource source) { }
+
+    // Sets the volume for a specific audio category (e.g., Music, SFX, UI)
+    public void SetCategoryVolume(AudioCategory category, float volume) { }
+
+    // Gets the current volume level for a specific audio category
+    public float GetCategoryVolume(AudioCategory category) { return 1f; }
+
+    // Applies user-defined audio preferences at runtime (loaded from saved data)
+    public void ApplyUserAudioSettings(AudioUserPreferences preferences) { }
+
+    // Checks whether a sound is currently playing (blocking repeat requests)
+    public bool IsPlaying(RaRa_AudioProfile profile) { return false; }
+
+    // Fades out an AudioSource over a defined duration
+    public void FadeOut(AudioSource source, float duration) { }
+```
 
 ### System Flowchart (Phase 1)
 
