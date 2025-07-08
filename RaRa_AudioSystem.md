@@ -127,3 +127,31 @@ flowchart TD
 - Trigger contextual sounds based on gameplay states (e.g., danger, stealth)
 - Play grouped sound sets with spacing (e.g., creature vocalizations)
 - Provide in-game debug mode to visualize active and playing sounds
+
+
+```
+
+### SO Contents
+- Name
+- Audio Type (Single, Conditional, Array)
+- Subcategory (SFX, Music, UI, Character?)
+- Bool Loopable
+- References
+   - 1 file for single
+   - 3 files for a conditional (On Hit, On Destroy, On Drop)
+   - 12 files for an array (Footseteps on multiple surfaces
+- Effects (need to R&D but not worth if too expensive)
+   - Bass
+   - Mid
+   - Treble
+   - Reverb
+   - Bit Crunch
+- Global Values
+   - Volume
+   - Spatial Fall Off Profile (prob from 3 prefabs we make)
+- Designer Notes (Notes from intial designer on ingestion - further feedback notes from Rob for changes)
+
+Audio Stuff from Corin
+Music Tracks being loopable for main soundtrak having multi layer options (Intensity 1, 2, 3)
+Music Tracks having a cue-in for first time that is not repeated on subsequent loops
+Therefore for music type audio we need to have a re-orderable list/array to hold the references and a separate referance for the cue-in audio track 
