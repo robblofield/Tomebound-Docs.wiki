@@ -72,7 +72,7 @@
 
 ---
 
-# 🛠 Remaining Features / To-Do List
+# Remaining Features / To-Do List
 
 ## **1. Room Rarity System**
 - **Initial Rarity:** Each component profile gets a rarity weight (e.g., Common, Rare, Epic, or just a float/int weight).
