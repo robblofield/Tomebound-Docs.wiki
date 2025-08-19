@@ -36,10 +36,10 @@ His goggles stay polished, his coat meticulously pressed in quiet hope that some
 #### **Nyx** – A lizard wizard with a flair for the occult and a wardrobe full of bones.
 `biologist` `druid-adjacent` `in-it-for-the-nightmares`
 
-He communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears ceremonial antlers from a skull he picked up in the Bayou whilst learning the ways of voodoo. What began as a phase (so his parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests he might eat your cat under a blood moon.
+She communes with vegetation, has been known to date the odd elemental, and performs unsettling rituals on coffee. Wears a ceremonial crown of bones she collected in the Bayou whilst learning the ways of voodoo. What began as a phase (so her parents suspected…) has long since hardened into a lifestyle—one that radiates the kind of energy that suggests she might eat your cat under a blood moon.
 > *"They buried it wrong. That’s why it still writhes." - Nyx, on why stores shouldn't pack your groceries for you"*
 
-He takes his persona seriously, speaks in cryptic fragments, and insists he can smell deceitful intentions. Whether any of that’s true is less important than the fact that he *believes* it is. He leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
+She takes her persona seriously, speaks in cryptic fragments, and insists she can smell deceitful intentions. Whether any of that’s true is less important than the fact that she *believes* it is. She leaves ominous chalk patterns in shared living spaces and insists the stars are angry—but won't say why.
 
 ---
 
