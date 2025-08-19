@@ -43,7 +43,7 @@ Victory unlocks the next district permanently and earns you valuable unlock poin
 | **Plazas**                | Core levels in a run. Cooperate to uncover hidden runes and arrange them in the correct sequence to unlock the Runegate. Mixes puzzles, platforming, combat, and time trials. |
 | **Battlegrounds**         | Pure combat-focused challenges. Successfully completing them rewards upgrades in the *Brutality* skill tree.                                                                  |
 | **Gauntlets**              | Parkour/platforming-focused. Timed obstacle courses rewarding upgrades in the *Survivalist* skill tree.                                                                       |
-| **Observatories**         | Puzzle-based levels filled with brainteasers and logic challenges. Rewards upgrades in the *Thinking Really Hard* skill tree *(final name TBC)*.                              |
+| **Observatories**         | Puzzle-based levels filled with brainteasers and logic challenges. Rewards upgrades in the *Intellect* skill tree.                             |
 | **Treasuries**            | Grab as much treasure as you can before time runs out. No power-ups here—just cold, hard cash.                                                                                |
 | **The Merchant’s Market** | A shop space. Spend your treasure on run-specific upgrades, if they’re in stock.                                                                                              |
 
